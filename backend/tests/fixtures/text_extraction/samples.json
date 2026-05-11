@@ -1,0 +1,189 @@
+{
+  "version": "1.0",
+  "description": "Text transaction extraction test samples (S2 spike). 15 representative cases covering common Chinese expense/income patterns.",
+  "confidence_threshold": 0.70,
+  "samples": [
+    {
+      "id": "s2_001",
+      "text": "今天买鞋 400 元",
+      "expected": {
+        "amount": "400.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "transaction_time": null,
+        "direction": "expense",
+        "category_hint": "服饰"
+      }
+    },
+    {
+      "id": "s2_002",
+      "text": "昨天打车去机场花了 68 块",
+      "expected": {
+        "amount": "68.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "transaction_time": null,
+        "direction": "expense",
+        "category_hint": "交通"
+      }
+    },
+    {
+      "id": "s2_003",
+      "text": "在麦当劳吃午饭 35.5 元，用支付宝付的",
+      "expected": {
+        "amount": "35.50",
+        "currency": "CNY",
+        "merchant_name": "麦当劳",
+        "transaction_time": null,
+        "direction": "expense",
+        "category_hint": "餐饮"
+      }
+    },
+    {
+      "id": "s2_004",
+      "text": "工资到账 12000",
+      "expected": {
+        "amount": "12000.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "transaction_time": null,
+        "direction": "income",
+        "category_hint": "工资收入"
+      }
+    },
+    {
+      "id": "s2_005",
+      "text": "3月15日在京东买了个耳机 299 元",
+      "expected": {
+        "amount": "299.00",
+        "currency": "CNY",
+        "merchant_name": "京东",
+        "transaction_time": null,
+        "direction": "expense",
+        "category_hint": "数码电子"
+      },
+      "notes": "Year ambiguous without context; transaction_time may be null or inferred"
+    },
+    {
+      "id": "s2_006",
+      "text": "报销了医药费 150",
+      "expected": {
+        "amount": "150.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "transaction_time": null,
+        "direction": "income",
+        "category_hint": "报销收入"
+      }
+    },
+    {
+      "id": "s2_007",
+      "text": "给孩子缴学费 3500",
+      "expected": {
+        "amount": "3500.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "transaction_time": null,
+        "direction": "expense",
+        "category_hint": "教育"
+      }
+    },
+    {
+      "id": "s2_008",
+      "text": "水电费 220 元",
+      "expected": {
+        "amount": "220.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "transaction_time": null,
+        "direction": "expense",
+        "category_hint": "生活缴费"
+      }
+    },
+    {
+      "id": "s2_009",
+      "text": "超市买菜花了 87.6",
+      "expected": {
+        "amount": "87.60",
+        "currency": "CNY",
+        "merchant_name": null,
+        "transaction_time": null,
+        "direction": "expense",
+        "category_hint": "超市生鲜"
+      }
+    },
+    {
+      "id": "s2_010",
+      "text": "看电影两张票 76 元",
+      "expected": {
+        "amount": "76.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "transaction_time": null,
+        "direction": "expense",
+        "category_hint": "娱乐"
+      }
+    },
+    {
+      "id": "s2_011",
+      "text": "房租转账 4500",
+      "expected": {
+        "amount": "4500.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "transaction_time": null,
+        "direction": "expense",
+        "category_hint": "住房租金"
+      }
+    },
+    {
+      "id": "s2_012",
+      "text": "借给朋友两百块",
+      "expected": {
+        "amount": "200.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "transaction_time": null,
+        "direction": "expense",
+        "category_hint": "借款"
+      },
+      "notes": "Ambiguous; model should capture amount and direction correctly"
+    },
+    {
+      "id": "s2_013",
+      "text": "健身房年卡 1980 元",
+      "expected": {
+        "amount": "1980.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "transaction_time": null,
+        "direction": "expense",
+        "category_hint": "运动健身"
+      }
+    },
+    {
+      "id": "s2_014",
+      "text": "今天股票分红 340 元",
+      "expected": {
+        "amount": "340.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "transaction_time": null,
+        "direction": "income",
+        "category_hint": "投资收益"
+      }
+    },
+    {
+      "id": "s2_015",
+      "text": "给老妈转了1000生活费",
+      "expected": {
+        "amount": "1000.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "transaction_time": null,
+        "direction": "expense",
+        "category_hint": "家庭转账"
+      }
+    }
+  ]
+}

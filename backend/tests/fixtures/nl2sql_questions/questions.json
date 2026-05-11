@@ -1,0 +1,158 @@
+{
+  "version": "1.0",
+  "description": "NL2SQL test questions for financial analytics (S4 spike). 15 representative questions across difficulty levels.",
+  "target_accuracy": 0.85,
+  "samples": [
+    {
+      "id": "s4_001",
+      "question": "上个月我花了多少钱",
+      "intent": "monthly_expense_total",
+      "difficulty": "easy",
+      "expected_tables": ["transactions"],
+      "requires_aggregation": true,
+      "requires_date_filter": true,
+      "requires_family_filter": true
+    },
+    {
+      "id": "s4_002",
+      "question": "今年餐饮类消费总额是多少",
+      "intent": "category_expense_ytd",
+      "difficulty": "easy",
+      "expected_tables": ["transactions", "categories"],
+      "requires_aggregation": true,
+      "requires_date_filter": true,
+      "requires_family_filter": true
+    },
+    {
+      "id": "s4_003",
+      "question": "最近30天每天的支出明细",
+      "intent": "daily_expense_breakdown",
+      "difficulty": "easy",
+      "expected_tables": ["transactions"],
+      "requires_aggregation": true,
+      "requires_date_filter": true,
+      "requires_family_filter": true
+    },
+    {
+      "id": "s4_004",
+      "question": "本月哪个分类花钱最多",
+      "intent": "top_category_current_month",
+      "difficulty": "medium",
+      "expected_tables": ["transactions", "categories"],
+      "requires_aggregation": true,
+      "requires_date_filter": true,
+      "requires_family_filter": true
+    },
+    {
+      "id": "s4_005",
+      "question": "过去3个月收入和支出对比",
+      "intent": "income_expense_comparison_3m",
+      "difficulty": "medium",
+      "expected_tables": ["transactions"],
+      "requires_aggregation": true,
+      "requires_date_filter": true,
+      "requires_family_filter": true
+    },
+    {
+      "id": "s4_006",
+      "question": "我的储蓄目标完成进度",
+      "intent": "goal_progress_summary",
+      "difficulty": "medium",
+      "expected_tables": ["goals"],
+      "requires_aggregation": false,
+      "requires_date_filter": false,
+      "requires_family_filter": true
+    },
+    {
+      "id": "s4_007",
+      "question": "上个季度消费最多的10个商家",
+      "intent": "top_merchants_last_quarter",
+      "difficulty": "medium",
+      "expected_tables": ["transactions"],
+      "requires_aggregation": true,
+      "requires_date_filter": true,
+      "requires_family_filter": true
+    },
+    {
+      "id": "s4_008",
+      "question": "我的月均消费过去半年是多少",
+      "intent": "monthly_avg_expense_6m",
+      "difficulty": "hard",
+      "expected_tables": ["transactions"],
+      "requires_aggregation": true,
+      "requires_date_filter": true,
+      "requires_family_filter": true
+    },
+    {
+      "id": "s4_009",
+      "question": "今年节假日期间和平时的消费对比",
+      "intent": "holiday_vs_weekday_expense",
+      "difficulty": "hard",
+      "expected_tables": ["transactions"],
+      "requires_aggregation": true,
+      "requires_date_filter": true,
+      "requires_family_filter": true,
+      "notes": "Holiday date list must be provided in context; challenging for SQL generation"
+    },
+    {
+      "id": "s4_010",
+      "question": "本月预算执行情况",
+      "intent": "budget_execution_current_month",
+      "difficulty": "medium",
+      "expected_tables": ["budgets", "transactions"],
+      "requires_aggregation": true,
+      "requires_date_filter": true,
+      "requires_family_filter": true
+    },
+    {
+      "id": "s4_011",
+      "question": "哪个月的餐饮支出最高",
+      "intent": "peak_food_expense_month",
+      "difficulty": "medium",
+      "expected_tables": ["transactions", "categories"],
+      "requires_aggregation": true,
+      "requires_date_filter": false,
+      "requires_family_filter": true
+    },
+    {
+      "id": "s4_012",
+      "question": "最近一笔超过1000元的支出是什么",
+      "intent": "last_large_expense",
+      "difficulty": "easy",
+      "expected_tables": ["transactions"],
+      "requires_aggregation": false,
+      "requires_date_filter": false,
+      "requires_family_filter": true
+    },
+    {
+      "id": "s4_013",
+      "question": "家庭成员各自的月均消费",
+      "intent": "per_member_monthly_avg",
+      "difficulty": "hard",
+      "expected_tables": ["transactions", "family_members"],
+      "requires_aggregation": true,
+      "requires_date_filter": false,
+      "requires_family_filter": true
+    },
+    {
+      "id": "s4_014",
+      "question": "我的储蓄率是多少",
+      "intent": "savings_rate_calculation",
+      "difficulty": "hard",
+      "expected_tables": ["transactions"],
+      "requires_aggregation": true,
+      "requires_date_filter": true,
+      "requires_family_filter": true
+    },
+    {
+      "id": "s4_015",
+      "question": "本周有哪些交通支出",
+      "intent": "weekly_transport_expense_list",
+      "difficulty": "easy",
+      "expected_tables": ["transactions", "categories"],
+      "requires_aggregation": false,
+      "requires_date_filter": true,
+      "requires_family_filter": true
+    }
+  ]
+}

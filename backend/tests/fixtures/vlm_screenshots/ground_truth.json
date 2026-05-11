@@ -1,0 +1,137 @@
+{
+  "version": "1.0",
+  "description": "Ground truth labels for VLM screenshot extraction tests (S1 spike). Images are placeholders; replace with actual test screenshots before running evals.",
+  "confidence_threshold": 0.85,
+  "samples": [
+    {
+      "id": "s1_001",
+      "image_file": "alipay_food_001.jpg",
+      "source": "alipay",
+      "expected": {
+        "amount": "45.00",
+        "currency": "CNY",
+        "merchant_name": "麦当劳",
+        "direction": "expense",
+        "payment_method": "alipay",
+        "category_hint": "餐饮"
+      }
+    },
+    {
+      "id": "s1_002",
+      "image_file": "wechat_transport_001.jpg",
+      "source": "wechat_pay",
+      "expected": {
+        "amount": "23.50",
+        "currency": "CNY",
+        "merchant_name": "滴滴出行",
+        "direction": "expense",
+        "payment_method": "wechat_pay",
+        "category_hint": "交通"
+      }
+    },
+    {
+      "id": "s1_003",
+      "image_file": "alipay_shopping_001.jpg",
+      "source": "alipay",
+      "expected": {
+        "amount": "299.00",
+        "currency": "CNY",
+        "merchant_name": "京东",
+        "direction": "expense",
+        "payment_method": "alipay",
+        "category_hint": "购物"
+      }
+    },
+    {
+      "id": "s1_004",
+      "image_file": "wechat_transfer_income_001.jpg",
+      "source": "wechat_pay",
+      "expected": {
+        "amount": "500.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "direction": "income",
+        "payment_method": "wechat_pay",
+        "category_hint": "转账收入"
+      }
+    },
+    {
+      "id": "s1_005",
+      "image_file": "alipay_medical_001.jpg",
+      "source": "alipay",
+      "expected": {
+        "amount": "128.00",
+        "currency": "CNY",
+        "merchant_name": "北京协和医院",
+        "direction": "expense",
+        "payment_method": "alipay",
+        "category_hint": "医疗"
+      }
+    },
+    {
+      "id": "s1_006",
+      "image_file": "wechat_utilities_001.jpg",
+      "source": "wechat_pay",
+      "expected": {
+        "amount": "220.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "direction": "expense",
+        "payment_method": "wechat_pay",
+        "category_hint": "生活缴费"
+      }
+    },
+    {
+      "id": "s1_007",
+      "image_file": "alipay_education_001.jpg",
+      "source": "alipay",
+      "expected": {
+        "amount": "3500.00",
+        "currency": "CNY",
+        "merchant_name": "新东方",
+        "direction": "expense",
+        "payment_method": "alipay",
+        "category_hint": "教育"
+      }
+    },
+    {
+      "id": "s1_008",
+      "image_file": "wechat_supermarket_001.jpg",
+      "source": "wechat_pay",
+      "expected": {
+        "amount": "87.60",
+        "currency": "CNY",
+        "merchant_name": "永辉超市",
+        "direction": "expense",
+        "payment_method": "wechat_pay",
+        "category_hint": "超市生鲜"
+      }
+    },
+    {
+      "id": "s1_009",
+      "image_file": "alipay_entertainment_001.jpg",
+      "source": "alipay",
+      "expected": {
+        "amount": "38.00",
+        "currency": "CNY",
+        "merchant_name": "万达影城",
+        "direction": "expense",
+        "payment_method": "alipay",
+        "category_hint": "娱乐"
+      }
+    },
+    {
+      "id": "s1_010",
+      "image_file": "wechat_salary_001.jpg",
+      "source": "wechat_pay",
+      "expected": {
+        "amount": "12000.00",
+        "currency": "CNY",
+        "merchant_name": null,
+        "direction": "income",
+        "payment_method": "wechat_pay",
+        "category_hint": "工资收入"
+      }
+    }
+  ]
+}
